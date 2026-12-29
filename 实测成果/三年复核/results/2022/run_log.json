@@ -1,0 +1,42 @@
+{
+  "time": "2026-12-29T12:26:09.667024+00:00",
+  "year": 2022,
+  "input": "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv",
+  "command": [
+    "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py",
+    "--year",
+    "2022",
+    "--input",
+    "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv",
+    "--output",
+    "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2022"
+  ],
+  "total": 36967,
+  "valid": 36967,
+  "excluded": 0,
+  "cuts": {
+    "POP": [
+      44.38245817,
+      279.84840459
+    ],
+    "BU": [
+      0.0,
+      0.9
+    ],
+    "CR": [
+      12.51,
+      57.73
+    ],
+    "FO": [
+      31.25,
+      84.81
+    ],
+    "GR": [
+      0.0
+    ],
+    "WA": [
+      0.0
+    ]
+  },
+  "acceptance": "非基准年"
+}

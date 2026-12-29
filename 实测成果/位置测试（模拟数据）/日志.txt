@@ -1,0 +1,20 @@
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py", "--year", "2024", "--input", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\test0.csv", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\case0"]
+PASS 36967 D:\A研究生作业\ai\新增\实测成果\位置测试（模拟数据）\case0
+
+退出码 0 耗时 0.58 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py", "--year", "2024", "--input", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\test1.csv", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\case1"]
+PASS 36967 D:\A研究生作业\ai\新增\实测成果\位置测试（模拟数据）\case1
+
+退出码 0 耗时 0.59 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py", "--year", "2024", "--input", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\test2.csv", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\case2"]
+PASS 36967 D:\A研究生作业\ai\新增\实测成果\位置测试（模拟数据）\case2
+
+退出码 0 耗时 0.57 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py", "--year", "2024", "--input", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\test3.csv", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\case3"]
+PASS 36967 D:\A研究生作业\ai\新增\实测成果\位置测试（模拟数据）\case3
+
+退出码 0 耗时 0.58 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py", "--year", "2024", "--input", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\test4.csv", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\位置测试（模拟数据）\\case4"]
+PASS 36967 D:\A研究生作业\ai\新增\实测成果\位置测试（模拟数据）\case4
+
+退出码 0 耗时 0.58 秒

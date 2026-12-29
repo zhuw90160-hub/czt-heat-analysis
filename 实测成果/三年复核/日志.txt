@@ -1,0 +1,43 @@
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\资料副本\\人工复现练习\\重建练习库.py"]
+本次输出 D:\A研究生作业\ai\新增\实测成果\三年复核\资料副本\人工复现练习\练习成果_20261229_202606
+实际读取 D:\A研究生作业\ai\新增\实测成果\三年复核\资料副本\长株潭热环境混合知识库\01_数据资源\研究期全量网格_36967格.csv
+实体 31 关系 45 检索文件 14 网格 36967
+完成。打开上方本次输出目录查看结果。
+
+退出码 0 耗时 2.57 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py", "--year", "2022", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2022"]
+非基准年 36967 D:\A研究生作业\ai\新增\实测成果\三年复核\results\2022
+
+退出码 0 耗时 0.83 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\spearman.py", "--year", "2022", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--results", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2022", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\rho\\2022.csv"]
+2022 36967 D:\A研究生作业\ai\新增\实测成果\三年复核\rho\2022.csv
+
+退出码 0 耗时 0.77 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\map_year.py", "--year", "2022", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--results", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2022", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\maps\\2022"]
+2022 P90=38.799845 overlap=2987/3697 baseline=9335/36967
+
+退出码 0 耗时 0.80 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py", "--year", "2023", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2023"]
+非基准年 36967 D:\A研究生作业\ai\新增\实测成果\三年复核\results\2023
+
+退出码 0 耗时 0.82 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\spearman.py", "--year", "2023", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--results", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2023", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\rho\\2023.csv"]
+2023 36967 D:\A研究生作业\ai\新增\实测成果\三年复核\rho\2023.csv
+
+退出码 0 耗时 0.80 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\map_year.py", "--year", "2023", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--results", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2023", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\maps\\2023"]
+2023 P90=34.428074 overlap=3033/3697 baseline=9426/36967
+
+退出码 0 耗时 0.82 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\run_analysis.py", "--year", "2024", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2024"]
+PASS 36967 D:\A研究生作业\ai\新增\实测成果\三年复核\results\2024
+
+退出码 0 耗时 0.84 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\spearman.py", "--year", "2024", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--results", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2024", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\rho\\2024.csv"]
+2024 36967 D:\A研究生作业\ai\新增\实测成果\三年复核\rho\2024.csv
+
+退出码 0 耗时 0.79 秒
+["D:\\python\\python.exe", "-B", "-X", "utf8", "D:\\A研究生作业\\ai\\czt-heat-analysis\\scripts\\map_year.py", "--year", "2024", "--input", "D:\\A研究生作业\\ai\\czt-heat-analysis\\格网属性.csv", "--results", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\results\\2024", "--output", "D:\\A研究生作业\\ai\\新增\\实测成果\\三年复核\\maps\\2024"]
+2024 P90=38.290883 overlap=3151/3697 baseline=9652/36967
+
+退出码 0 耗时 0.81 秒
