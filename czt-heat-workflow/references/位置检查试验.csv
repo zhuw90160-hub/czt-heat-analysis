@@ -1,0 +1,6 @@
+﻿case,numeric_check,location_check
+未改动,PASS,通过
+互换前两格编号,PASS,编号与行列映射不一致
+首格行号偏移,PASS,格网编号、行列或总数异常
+首格列号偏移,PASS,编号与行列映射不一致
+前两格位置重合,PASS,格网编号、行列或总数异常

@@ -1,0 +1,9 @@
+numpy
+rasterio
+shapely>=2.0
+pyproj
+pyshp
+pyogrio
+requests
+Pillow>=10.0
+openpyxl
